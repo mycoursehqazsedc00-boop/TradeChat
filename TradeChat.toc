@@ -1,0 +1,10 @@
+## Interface: 11200
+## Title: TradeChat
+## Notes: Logs completed trades (gold, items, enchants) to chat with searchable history, recent-trade reminders, and anti-scam alerts.
+## Author: Giselbaer
+## Version: 1.0.0
+## SavedVariables: TradeChatDB
+## OptionalDeps: pfUI
+
+TradeChat.lua
+TradeChatUI.lua
